@@ -1,7 +1,7 @@
 [README.md](https://github.com/user-attachments/files/35530257/README.md)
 <div align="center">
 
-<img src="./assets/banner.jpg" width="100%" alt="Green pixel-art banner" />
+<img src="./users/sriman/downloads/Alpha pattern #120016.jpeg" width="100%" alt="Green pixel-art banner" />
 
 # S R I M A N &nbsp; B A C H U
 
