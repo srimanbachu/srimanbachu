@@ -1,7 +1,9 @@
+<img width="735" height="175" alt="Alpha pattern #120016" src="https://github.com/user-attachments/assets/7d58cf8a-2890-41a9-b797-41267b23df3d" />
 [README.md](https://github.com/user-attachments/files/35530257/README.md)
 <div align="center">
 
-<img src="./users/sriman/downloads/Alpha pattern #120016.jpeg" width="100%" alt="Green pixel-art banner" />
+![Uploading Alpha pattern #120016.jpeg…]()
+
 
 # S R I M A N &nbsp; B A C H U
 
