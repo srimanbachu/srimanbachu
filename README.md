@@ -1,3 +1,4 @@
+<img width="1440" height="1440" alt="From Klickpin com- Try these 31 Chic nail design inspiration that look expensive while staying practical realistic and beginner friendly for busy" src="https://github.com/user-attachments/assets/4eb4fabb-72c9-42ae-9ac4-f98182ca0743" />
 <img width="735" height="175" alt="Alpha pattern #120016" src="https://github.com/user-attachments/assets/7d58cf8a-2890-41a9-b797-41267b23df3d" />
 [README.md](https://github.com/user-attachments/files/35530257/README.md)
 <div align="center">
