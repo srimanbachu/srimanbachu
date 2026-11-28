@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35530632/README.md)
+
 <!-- PROFILE / 001 -->
 <div align="center">
   <img src="https://github.com/user-attachments/assets/7d58cf8a-2890-41a9-b797-41267b23df3d" alt="Green pixel-art banner" width="100%" />
