@@ -4,7 +4,7 @@
   <h1>Sriman Bachu</h1>
 
   <!-- replace with GIF url once uploaded: loops + width works -->
-  <img src="https://github.com/user-attachments/assets/<GIF-ID>" width="400" alt="signal" />
+  https://github.com/user-attachments/assets/f799eff1-62bb-4ca0-a1e2-71384dd773ad
 
   <br />
   <br />
