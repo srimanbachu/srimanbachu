@@ -1,4 +1,4 @@
-<img src="./starry-night.svg" width="100%" alt="A pixel cypress under a swirling blue sky and golden stars" />
+<img src="./starry-night.svg" width="100%" alt="A rotating ASCII star beside a cypress under a swirling blue pixel sky" />
 
 <h3><img src="./pixel-star.svg" width="14" height="14" alt="" />&nbsp; Sriman Bachu</h3>
 
