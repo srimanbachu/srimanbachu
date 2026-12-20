@@ -1,6 +1,6 @@
 <img src="./starry-night.svg" width="100%" alt="A pixel cypress under a swirling blue sky and golden stars" />
 
-<h3><img src="./pixel-star.svg" width="18" height="18" align="center" alt="" />&nbsp; Sriman Bachu</h3>
+<h3><img src="./pixel-star.svg" width="14" height="14" alt="" />&nbsp; Sriman Bachu</h3>
 
 <p>
   I design UIs and build full-stack apps.<br />
